@@ -7,18 +7,17 @@ frontend/node_modules/
 dist/
 build/
 
-# Logs
+
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Environment variables
 .env
 backend/.env
 frontend/.env
 
-# System files
+
 .DS_Store
 Thumbs.db
 
